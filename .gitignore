@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.uv/
+*.egg-info/
+dist/
+build/
+
+# JavaScript/Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+package-lock.json
+
+# Godot 4
+.godot/
+*.import
+export_presets.cfg
+*.translation
+
+# Arduino
+*.hex
+*.elf
+*.bin
+*.o
+*.a
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# Environment/Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# IDEs
+.vscode/
+!.devcontainer/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+screenshots/
+test-results/
